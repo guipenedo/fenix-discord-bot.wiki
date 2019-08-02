@@ -10,7 +10,7 @@
 	npm install
 	```
 3. Instalar [MongoDB](https://docs.mongodb.com/manual/installation/)
-4. Copiar o ficheiro *.env.default* para *.env* e preenchê-lo (ver configuração)
+4. Copiar o ficheiro *.env.default* para *.env* e preenchê-lo (ver [configuração](https://github.com/guipenedo/fenix-discord-bot/wiki/Configura%C3%A7%C3%A3o))
 	```
 	cp .env.default .env
 	```
@@ -24,5 +24,5 @@
 
 	[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/guipenedo/fenix-discord-bot)
 2. Definir um nome e região
-3. Preencher Config Vars (ver configuração)
+3. Preencher Config Vars (ver [configuração](https://github.com/guipenedo/fenix-discord-bot/wiki/Configura%C3%A7%C3%A3o))
 4. Carregar em "Deploy app"
